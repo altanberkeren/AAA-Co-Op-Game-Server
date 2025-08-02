@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "AAA-Co-Op-Game-Server",
+			"path": "."
+		},
+		{
+			"name": "domain",
+			"path": "../Nebilim/CS308-Co-op-Game-Server/domain"
+		},
+		{
+			"name": "manager",
+			"path": "../Nebilim/CS308-Co-op-Game-Server/manager"
+		},
+		{
+			"name": "middleware",
+			"path": "../Nebilim/CS308-Co-op-Game-Server/middleware"
+		},
+		{
+			"name": "routes",
+			"path": "../Nebilim/CS308-Co-op-Game-Server/routes"
+		},
+		{
+			"name": "webSocet",
+			"path": "../Nebilim/CS308-Co-op-Game-Server/webSocet"
+		}
+	],
+	"settings": {}
+}
